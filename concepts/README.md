@@ -61,7 +61,7 @@ Although we're learning MongoDB by storing simple fruit documents, the same fund
 
 The scale and complexity change, but the fundamental **CRUD operations remain the same**.
 
-You can explore more examples through [MongoDB's official customer case studies](https://www.mongodb.com/solutions/customer-case-studies?utm_source=chatgpt.com).
+You can explore more examples through [MongoDB's official customer case studies](https://www.mongodb.com/solutions/customer-case-studies).
 
 ## Why not a SQL Database?
 
