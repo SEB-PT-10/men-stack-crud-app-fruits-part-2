@@ -35,6 +35,8 @@ Keep the page simple at this stage. We will add the selected fruit’s informati
 <details>
 <summary><strong>💡 View solution</strong></summary>
 
+<hr>
+
 <p>In <code>views/fruits/index.ejs</code>, replace the heading inside your existing loop:</p>
 
 <pre><code class="language-html">&lt;h2&gt;
@@ -69,6 +71,8 @@ Keep the page simple at this stage. We will add the selected fruit’s informati
 })</code></pre>
 
 <p>The <code>:fruitId</code> part allows this route to match different fruit IDs. One route displays the same EJS template for each matching URL.</p>
+
+<hr>
 
 </details>
 
@@ -110,6 +114,8 @@ The page will still say **Fruit Details** for now.
 <details>
 <summary><strong>💡 View solution</strong></summary>
 
+<hr>
+
 <p>Update your existing Show route:</p>
 
 <pre><code class="language-javascript">app.get('/fruits/:fruitId', async (req, res) =&gt; {
@@ -124,6 +130,8 @@ The page will still say **Fruit Details** for now.
 <p><code>await</code> waits for the database result. The route callback uses <code>async</code> so we can use <code>await</code> inside it.</p>
 
 <p><code>foundFruit</code> contains the document we found.</p>
+
+<hr>
 
 </details>
 
@@ -164,6 +172,8 @@ Add this rule to `public/style.css`:
 <details>
 <summary><strong>💡 View solution</strong></summary>
 
+<hr>
+
 <p>Update the Show route to pass the found document to EJS:</p>
 
 <pre><code class="language-javascript">app.get('/fruits/:fruitId', async (req, res) =&gt; {
@@ -201,6 +211,8 @@ Add this rule to `public/style.css`:
   &lt;a href="/fruits"&gt;Back to All Fruits&lt;/a&gt;
 &lt;/body&gt;
 &lt;/html&gt;</code></pre>
+
+<hr>
 
 </details>
 
