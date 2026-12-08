@@ -1,0 +1,235 @@
+{
+  "org": {
+    "friendlyName": "Modular Curriculum All Courses",
+    "name": "modular-curriculum-all-courses"
+  },
+  "repo": {
+    "friendlyName": "Fruits Part 2: Save and Read with MongoDB",
+    "name": "men-stack-crud-app-fruits-part-2",
+    "type": "Lesson",
+    "about": "Continue the Fruits app from Part 1. Discover how databases keep data, connect to local MongoDB, and create a Fruit model. Replace array storage with database operations, then build a page for one fruit.",
+    "starterCode": "",
+    "solutionCode": "",
+    "deployedSite": ""
+  },
+  "courses": [
+    {
+      "name": "fallback",
+      "courseAcronym": "",
+      "courseFullName": "",
+      "logoUrl": "",
+      "microlessons": [
+        {
+          "friendlyName": "Setup",
+          "dirName": "setup",
+          "type": "Content",
+          "skill": "Verify the Part 1 app before adding MongoDB",
+          "learningObjective": "Verify the Part 1 app before adding MongoDB",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 5
+        },
+        {
+          "friendlyName": "Why We Need a Database",
+          "dirName": "concepts",
+          "type": "Content",
+          "skill": "Explain persistent storage, documents, collections and Mongoose",
+          "learningObjective": "Explain persistent storage, documents, collections and Mongoose",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 10
+        },
+        {
+          "friendlyName": "Connect to MongoDB",
+          "dirName": "use-mongoose-to-connect-to-mongodb",
+          "type": "Content",
+          "skill": "Connect the existing Express app to a MongoDB database",
+          "learningObjective": "Connect the existing Express app to a MongoDB database",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 15
+        },
+        {
+          "friendlyName": "Build the Fruit Model",
+          "dirName": "build-the-fruit-model",
+          "type": "Content",
+          "skill": "Define a schema and export a Mongoose model",
+          "learningObjective": "Define a schema and export a Mongoose model",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 10
+        },
+        {
+          "friendlyName": "Save a Fruit in MongoDB",
+          "dirName": "create-a-fruit",
+          "type": "Content",
+          "skill": "Replace array storage with a Mongoose create operation",
+          "learningObjective": "Replace array storage with a Mongoose create operation",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 12
+        },
+        {
+          "friendlyName": "Read Fruits from MongoDB",
+          "dirName": "build-the-fruits-index-page",
+          "type": "Content",
+          "skill": "Retrieve stored documents and render the existing Index page",
+          "learningObjective": "Retrieve stored documents and render the existing Index page",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 10
+        },
+        {
+          "friendlyName": "Build the Fruit Show Page",
+          "dirName": "build-the-fruits-show-page",
+          "type": "Content",
+          "skill": "Read one document using a URL parameter and its unique ID",
+          "learningObjective": "Read one document using a URL parameter and its unique ID",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 15
+        },
+        {
+          "friendlyName": "Part 2 Checkpoint",
+          "dirName": "recap",
+          "type": "Content",
+          "skill": "Verify persistence, Create, Index and Show",
+          "learningObjective": "Verify persistence, Create, Index and Show",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 10
+        }
+      ],
+      "isHeaderShown": true,
+      "isHeaderModuleNavShown": true,
+      "isHeaderHomeNavShown": true,
+      "isHeaderMicrolessonNavShown": true,
+      "isHeaderMicrolessonVideoLinkShown": false,
+      "isHeaderNavSettingsShown": true,
+      "isFooterCopyrightShown": true,
+      "isFooterLessonNavShown": true,
+      "isStickyNavSettingShown": true,
+      "isStickyNavAllowed": true,
+      "isFixedNavAllowed": true,
+      "isStickyNavDefault": true,
+      "isStickyNavForcedDefault": false,
+      "isFixedNavForcedDefault": false,
+      "isDarkModeSettingShown": true,
+      "isDarkModeAllowed": true,
+      "isLightModeAllowed": true,
+      "isLightModeDefault": true,
+      "isLightModeForcedDefault": false,
+      "isDarkModeForcedDefault": false,
+      "isActivityTimeShown": true
+    },
+    {
+      "name": "seb",
+      "courseAcronym": "",
+      "courseFullName": "",
+      "logoUrl": "",
+      "microlessons": [
+        {
+          "friendlyName": "Setup",
+          "dirName": "setup",
+          "type": "Content",
+          "skill": "Verify the Part 1 app before adding MongoDB",
+          "learningObjective": "Verify the Part 1 app before adding MongoDB",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 5
+        },
+        {
+          "friendlyName": "Why We Need a Database",
+          "dirName": "concepts",
+          "type": "Content",
+          "skill": "Explain persistent storage, documents, collections and Mongoose",
+          "learningObjective": "Explain persistent storage, documents, collections and Mongoose",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 10
+        },
+        {
+          "friendlyName": "Connect to MongoDB",
+          "dirName": "use-mongoose-to-connect-to-mongodb",
+          "type": "Content",
+          "skill": "Connect the existing Express app to a MongoDB database",
+          "learningObjective": "Connect the existing Express app to a MongoDB database",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 15
+        },
+        {
+          "friendlyName": "Build the Fruit Model",
+          "dirName": "build-the-fruit-model",
+          "type": "Content",
+          "skill": "Define a schema and export a Mongoose model",
+          "learningObjective": "Define a schema and export a Mongoose model",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 10
+        },
+        {
+          "friendlyName": "Save a Fruit in MongoDB",
+          "dirName": "create-a-fruit",
+          "type": "Content",
+          "skill": "Replace array storage with a Mongoose create operation",
+          "learningObjective": "Replace array storage with a Mongoose create operation",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 12
+        },
+        {
+          "friendlyName": "Read Fruits from MongoDB",
+          "dirName": "build-the-fruits-index-page",
+          "type": "Content",
+          "skill": "Retrieve stored documents and render the existing Index page",
+          "learningObjective": "Retrieve stored documents and render the existing Index page",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 10
+        },
+        {
+          "friendlyName": "Build the Fruit Show Page",
+          "dirName": "build-the-fruits-show-page",
+          "type": "Content",
+          "skill": "Read one document using a URL parameter and its unique ID",
+          "learningObjective": "Read one document using a URL parameter and its unique ID",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 15
+        },
+        {
+          "friendlyName": "Part 2 Checkpoint",
+          "dirName": "recap",
+          "type": "Content",
+          "skill": "Verify persistence, Create, Index and Show",
+          "learningObjective": "Verify persistence, Create, Index and Show",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 10
+        }
+      ],
+      "isHeaderShown": true,
+      "isHeaderModuleNavShown": true,
+      "isHeaderHomeNavShown": true,
+      "isHeaderMicrolessonNavShown": true,
+      "isHeaderMicrolessonVideoLinkShown": false,
+      "isHeaderNavSettingsShown": true,
+      "isFooterCopyrightShown": true,
+      "isFooterLessonNavShown": true,
+      "isStickyNavSettingShown": true,
+      "isStickyNavAllowed": true,
+      "isFixedNavAllowed": true,
+      "isStickyNavDefault": true,
+      "isStickyNavForcedDefault": false,
+      "isFixedNavForcedDefault": false,
+      "isDarkModeSettingShown": true,
+      "isDarkModeAllowed": true,
+      "isLightModeAllowed": true,
+      "isLightModeDefault": true,
+      "isLightModeForcedDefault": false,
+      "isDarkModeForcedDefault": false,
+      "isActivityTimeShown": true
+    }
+  ]
+}

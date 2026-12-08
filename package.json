@@ -1,0 +1,13 @@
+{
+  "name": "men-stack-crud-app-fruits-part-2",
+  "version": "1.0.0",
+  "description": "Continue the Fruits app from Part 1. Discover how databases keep data, connect to local MongoDB, and create a Fruit model. Replace array storage with database operations, then build a page for one fruit.",
+  "scripts": {
+    "mdv": "node md-validate.js"
+  },
+  "type": "module",
+  "author": "General Assembly",
+  "devDependencies": {
+    "ga-mdlint": "^1.0.5"
+  }
+}
