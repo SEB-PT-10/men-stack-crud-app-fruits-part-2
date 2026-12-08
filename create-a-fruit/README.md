@@ -5,38 +5,38 @@
 
 **Learning objective:** By the end of this lesson, students will be able to replace array storage with a Mongoose create operation.
 
-## Problem: We have a model, but we are still saving fruits in memory
+## We have a model, but we are still saving fruits in memory
 
 Look at the Create route. Most of it can stay the same. We only need to change where we store the object.
 
 Before:
 
 ```js
-fruits.push(req.body);
+fruits.push(req.body)
 ```
 
 After:
 
 ```js
-await Fruit.create(req.body);
+await Fruit.create(req.body)
 ```
 
 `Fruit.create()` sends a request to MongoDB to create a new fruit document. Database operations take time, so we use `await`. A function that uses `await` must be marked `async` here. We wait before responding so that we do not tell the user we saved something before MongoDB finishes.
 
-Replace the entire Create route:
+Update the Create route:
 
 ```js
 app.post('/fruits', async (req, res) => {
   if (req.body.isReadyToEat === 'on') {
-    req.body.isReadyToEat = true;
+    req.body.isReadyToEat = true
   } else {
-    req.body.isReadyToEat = false;
+    req.body.isReadyToEat = false
   }
 
-  const createdFruit = await Fruit.create(req.body);
-  console.log(createdFruit);
-  res.redirect('/fruits');
-});
+  const createdFruit = await Fruit.create(req.body)
+  console.log(createdFruit)
+  res.redirect('/fruits')
+})
 ```
 
 At this point, we have not changed the Index route. Keep the temporary array for one more step.
