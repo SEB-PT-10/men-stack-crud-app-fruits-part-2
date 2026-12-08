@@ -85,9 +85,9 @@ We need to find the document that matches the ID in the URL.
 Previously, we used `Fruit.find({})` to retrieve an array of fruit documents. Mongoose also gives us:
 
 ```js
-let id = '507f1f77bcf86cd799439011'
+let fruitId = '507f1f77bcf86cd799439011'
 
-Fruit.findById(id) // passing an id variable
+Fruit.findById(fruitId) // passing an id variable
 ```
 
 This method searches for one document with a matching `_id`. The argument should be the **ID value** of the fruit we want.
