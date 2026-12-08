@@ -5,7 +5,7 @@
 
 **Learning objective:** By the end of this lesson, students will be able to explain persistent storage, documents, collections and Mongoose.
 
-## Our problem: Data disappears when the server restarts
+## Data disappears when the server restarts
 
 The array lives in the memory of our Node process. When the process stops, its contents are lost. Starting it again runs `const fruits = []` again.
 
@@ -27,5 +27,3 @@ MongoDB is the database system. **Mongoose** is a JavaScript package that helps 
 The browser sends a request to Express. Our route uses Mongoose to read or change documents in MongoDB. After that operation finishes, Express sends a response to the browser.
 
 We are not replacing Express or EJS. We are adding a way to save and retrieve data in the back end. The browser still speaks to Express.
-
-🎓 **You Do:** In a clinic app, what could be the database, collection and document? Why is a database important for appointments?

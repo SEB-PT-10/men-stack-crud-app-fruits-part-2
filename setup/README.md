@@ -3,11 +3,9 @@
   <span class="subhead">Setup</span>
 </h1>
 
-**Learning objective:** By the end of this lesson, students will be able to verify the Part 1 app before adding a database.
-
 ## Continue the Part 1 application
 
-Open the **student app** you built in Part 1, named `men-stack-crud-app-fruits`. Keep using this same application repository across all three parts.
+Open the app you built in Part 1, named `men-stack-crud-app-fruits`. Keep using this same application repository across all three parts.
 
 From your lectures folder:
 
@@ -31,10 +29,6 @@ If nodemon is already running for this app, keep that process running instead of
 
 Visit `/fruits/new`, add a fruit, and confirm the redirect shows it on `/fruits`.
 
-🎓 **You Do:** Type `rs` in the running nodemon terminal and press Enter. Refresh `/fruits`. Confirm that the array is empty again. This is the problem we will solve in Part 2.
-
 ## Prepare for the next section
-
-Keep the existing array, forms and stylesheet. We will change the storage code one route at a time.
 
 MongoDB and Mongoose will be introduced in the following sections. [Local MongoDB Setup](../use-mongodb-locally/README.md) is available if your instructor has not already prepared MongoDB Community Server and Compass.
