@@ -63,6 +63,112 @@ The scale and complexity change, but the fundamental **CRUD operations remain th
 
 You can explore more examples through [MongoDB's official customer case studies](https://www.mongodb.com/solutions/customer-case-studies?utm_source=chatgpt.com).
 
+## Why not a SQL Database?
+
+You would typically choose a **NoSQL database like MongoDB** over a SQL database like PostgreSQL when your data is flexible, varied, or naturally represented as objects rather than rows and tables.
+
+## **1. Flexible data structures**
+
+Imagine we're building an online store that sells different types of products.
+
+In a SQL database, we might have a products table:
+
+| ID | Name    | Price | Size | Color | Storage |
+| -- | ------- | ----- | ---- | ----- | ------- |
+| 1  | T-shirt | $20   | M    | Blue  | NULL    |
+| 2  | iPhone  | $800  | NULL | Black | 128GB   |
+| 3  | Banana  | $1    | NULL | NULL  | NULL    |
+
+Not every property is relevant to every product. We could redesign our tables to accommodate this, but that introduces additional complexity.
+
+In MongoDB, documents in the same collection can have different properties:
+
+```
+{
+  name: "T-shirt",
+  price: 20,
+  size: "M",
+  color: "Blue"
+}
+```
+
+```
+{
+  name: "iPhone",
+  price: 800,
+  color: "Black",
+  storage: "128GB"
+}
+```
+
+```
+{
+  name: "Banana",
+  price: 1
+}
+```
+
+This is particularly useful for product catalogs, content management systems and applications with evolving requirements.
+
+## **2. Data can be stored together naturally**
+
+Imagine we're building a blogging application.
+
+![image](./assets/mongodb.png)
+
+MongoDB allows us to store nested objects and arrays directly inside documents.
+
+This can make retrieving related information simpler, particularly when we frequently need that information together.
+
+## **3. Familiarity for JavaScript developers**
+
+Consider a JavaScript object:
+
+```
+const fruit = {
+  name: "Mango",
+  color: "Yellow",
+  isReadyToEat: true
+}
+```
+
+A MongoDB document looks remarkably similar:
+
+```
+{
+  _id: ObjectId("..."),
+  name: "Mango",
+  color: "Yellow",
+  isReadyToEat: true
+}
+```
+
+There's less translation between how we represent data in our application and how we store it in our database. This is one reason MongoDB pairs nicely with Node.js and Express.
+
+## **4. Horizontal scaling**
+
+MongoDB has built-in support for **sharding**, which allows data to be distributed across multiple servers.
+
+Instead of storing everything on one machine, we distribute the data across multiple machines.
+
+This can be useful for applications with enormous amounts of data. SQL databases can also scale horizontally, so this is not an exclusively NoSQL capability.
+
+## **When would you choose one over the other?**
+
+| Application                    | Possible choice | Why?                                          |
+| ------------------------------ | --------------- | --------------------------------------------- |
+| Social media platform          | NoSQL           | Varied content and nested data                |
+| Product catalog                | NoSQL           | Different product attributes                  |
+| Content management system      | NoSQL           | Flexible content structures                   |
+| Banking system                 | SQL             | Strict data integrity                         |
+| University registration system | SQL             | Many interconnected relationships             |
+| Accounting system              | SQL             | Structured data and consistency               |
+| Payroll system                 | SQL             | Predictable data structures and relationships |
+
+These are preferences rather than absolute rules. MongoDB also supports schemas, relationships, validation and transactions, while modern SQL databases can support flexible JSON data.
+
+**The main takeaway:** Neither database is inherently better than the other. The choice depends on the nature of your data, how your application accesses it, and what guarantees your application needs.
+
 ## Our Database
 
 For our app, the `fruits` database contains a `fruits` collection. That collection holds individual documents, such as an Apple document and a Mango document.
