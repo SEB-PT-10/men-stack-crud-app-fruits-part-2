@@ -13,7 +13,7 @@ Two fruits can have the same name, but each document has its own unique `_id`. W
 
 ## 🎓 You Do 1: Build the Links, Route, and Page
 
-Think back to our EJS lesson. We created links with different values in their URLs, then used one dynamic route to handle those requests.
+Think back to our [EJS lesson](https://ga-curriculum.github.io/ejs/adding-a-show-route/). We created links with different values in their URLs, then used one dynamic route to handle those requests.
 
 Use that same pattern here.
 
