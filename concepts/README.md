@@ -23,7 +23,7 @@ MongoDB is used by over **67,000 customers**, including approximately **75% of F
 | ----------------- | ------------------------------------------------------ |
 | **Adobe**         | Managing large amounts of digital content              |
 | **Toyota**        | Connected vehicles, safety systems and smart factories |
-| **Delivery Hero** | Managing a catalog of over 100 million products        |
+| **Delivery Hero** | **Parent company of Talabat 🟧**                       |
 | **Vodafone**      | Internet of Things (IoT) applications and services     |
 | **Wells Fargo**   | Card payment processing                                |
 | **Forbes**        | Digital publishing and content management              |
